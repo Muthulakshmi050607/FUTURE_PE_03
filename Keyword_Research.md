@@ -1,38 +1,36 @@
-# Keyword Research – The Golden Sip
+# Keyword research and search intent
 
-## 1. Primary Keywords
-- Best cafe in Chennai
-- Coffee shop in Chennai
-- Best beverages in Chennai
-- Cafe near me
-- Fresh juice shop in Chennai
+These 24 candidates come from the business brief, local listings and visitor questions. Priority reflects editorial relevance. No paid-tool estimates or live search volumes were used. The first phrase per page is primary. The last is a longer question or specific request.
 
-## 2. Secondary Keywords
-- Best coffee varieties
-- Fresh fruit juices
-- Chocolate milkshakes
-- Affordable cafes in Chennai
-- Cafe with a comfortable atmosphere
+| Phrase | Role | Intent | Reader wants to | Page |
+|---|---|---|---|---|
+| café in Mylapore | Primary | Local commercial | Compare nearby venues | [A coffee lover’s guide to The Brew Room in Mylapore](SEO_Blog_Article.md) |
+| coffee shop near RK Salai | Secondary | Local discovery | Find a landmark | [A coffee lover’s guide to The Brew Room in Mylapore](SEO_Blog_Article.md) |
+| The Brew Room Savera Hotel | Secondary | Navigational | Locate a named café | [A coffee lover’s guide to The Brew Room in Mylapore](SEO_Blog_Article.md) |
+| how to reach The Brew Room Mylapore | Long-tail | Navigational | Get directions | [A coffee lover’s guide to The Brew Room in Mylapore](SEO_Blog_Article.md) |
+| cappuccino vs latte | Primary | Informational | Compare two cups | [Cappuccino or latte? Start with the foam](Supporting_Blogs/01_cappuccino_vs_latte.md) |
+| latte milk foam | Secondary | Informational | Understand texture | [Cappuccino or latte? Start with the foam](Supporting_Blogs/01_cappuccino_vs_latte.md) |
+| espresso drinks with milk | Secondary | Informational | Explore options | [Cappuccino or latte? Start with the foam](Supporting_Blogs/01_cappuccino_vs_latte.md) |
+| which has more foam latte or cappuccino | Long-tail | Informational | Choose by foam | [Cappuccino or latte? Start with the foam](Supporting_Blogs/01_cappuccino_vs_latte.md) |
+| cold brew vs iced coffee | Primary | Informational | Compare methods | [Cold brew, iced coffee or hot coffee?](Supporting_Blogs/02_cold_brew_vs_iced_coffee.md) |
+| cold drip coffee | Secondary | Informational | Learn about extraction | [Cold brew, iced coffee or hot coffee?](Supporting_Blogs/02_cold_brew_vs_iced_coffee.md) |
+| cold coffee in Chennai | Secondary | Local commercial | Find a local drink | [Cold brew, iced coffee or hot coffee?](Supporting_Blogs/02_cold_brew_vs_iced_coffee.md) |
+| is iced coffee brewed hot | Long-tail | Informational | Resolve a common confusion | [Cold brew, iced coffee or hot coffee?](Supporting_Blogs/02_cold_brew_vs_iced_coffee.md) |
+| breakfast café in Mylapore | Primary | Local commercial | Plan breakfast | [Breakfast and coffee in Mylapore](Supporting_Blogs/03_breakfast_in_mylapore.md) |
+| breakfast near RK Salai | Secondary | Local commercial | Pick a location | [Breakfast and coffee in Mylapore](Supporting_Blogs/03_breakfast_in_mylapore.md) |
+| coffee and breakfast Chennai | Secondary | Local commercial | Combine food and coffee | [Breakfast and coffee in Mylapore](Supporting_Blogs/03_breakfast_in_mylapore.md) |
+| where to meet for breakfast in Mylapore | Long-tail | Local commercial | Coordinate a visit | [Breakfast and coffee in Mylapore](Supporting_Blogs/03_breakfast_in_mylapore.md) |
+| coffee and dessert pairings | Primary | Informational | Find combinations | [Coffee and dessert pairings to try](Supporting_Blogs/04_coffee_dessert_pairings.md) |
+| coffee with chocolate cake | Secondary | Informational | Balance sweetness | [Coffee and dessert pairings to try](Supporting_Blogs/04_coffee_dessert_pairings.md) |
+| latte and pastry | Secondary | Informational | Match textures | [Coffee and dessert pairings to try](Supporting_Blogs/04_coffee_dessert_pairings.md) |
+| what coffee goes with fruit desserts | Long-tail | Informational | Choose a cold drink | [Coffee and dessert pairings to try](Supporting_Blogs/04_coffee_dessert_pairings.md) |
+| garden café in Chennai | Primary | Local commercial | Compare settings | [Planning a garden café meetup in Chennai](Supporting_Blogs/05_garden_cafe_meetup.md) |
+| outdoor café Mylapore | Secondary | Local commercial | Check outdoor seating | [Planning a garden café meetup in Chennai](Supporting_Blogs/05_garden_cafe_meetup.md) |
+| coffee meetup Chennai | Secondary | Local commercial | Coordinate a group | [Planning a garden café meetup in Chennai](Supporting_Blogs/05_garden_cafe_meetup.md) |
+| where to meet friends for coffee in Mylapore | Long-tail | Local commercial | Pick a meeting point | [Planning a garden café meetup in Chennai](Supporting_Blogs/05_garden_cafe_meetup.md) |
 
-## 3. Long-Tail Keywords
-- Best cafe to visit with friends in Chennai
-- Where to find fresh fruit juices in Chennai
-- Affordable coffee shops in Chennai
-- Best milkshakes near me
-- Popular beverages to try at a cafe
+## Priority and validation
 
-## 4. Search Intent
+Start with the venue and address queries because they lead directly to a visit decision. Next cover breakfast and group planning. Coffee comparisons can help readers earlier in the decision. Keep the general location query on the pillar page and the group-specific query on the garden article.
 
-| Keyword | Search Intent |
-|---|---|
-| Best cafe in Chennai | Commercial |
-| Coffee shop in Chennai | Local |
-| Fresh fruit juices | Informational |
-| Affordable cafes in Chennai | Commercial |
-| Cafe near me | Local |
-
-## 5. SEO Strategy
-The Golden Sip will target local customers through Chennai-related keywords and create helpful blog content about coffee, beverages, juices, and café experiences.
-
-## 6. Research Note
-These are suggested target keywords for the project. Search volume, competition, and ranking difficulty have not yet been verified using live SEO tools.
+If the pages go live, compare impressions and clicks by query and landing page over equal periods. Check whether two pages compete for the same question before changing a title.

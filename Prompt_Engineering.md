@@ -1,62 +1,45 @@
-# Prompt Engineering – The Golden Sip
+# BrewRank AI · Reusable prompt sequence
 
-## 1. Project Objective
+[Original brief](Prompts/01_Business_Profile.md) · [Prompt 01 captures](Screenshots/01_Business_Profile/)
 
-To develop an AI prompt workflow that generates SEO-friendly blog content, keyword ideas, content clusters, internal linking suggestions, and local SEO content for a fictional café business.
+Prompt 01 was supplied in chat. Steps 02–07 are reusable templates for reproducing and reviewing the work. The screenshots cover only the original profile request and response.
 
-## 2. Main AI Prompt
+## Shared input
 
-Act as an experienced SEO content strategist and digital marketing specialist.
+Replace the business, neighbourhood, city, sources and offerings for each project. For this example use The Brew Room at The Savera Hotel, Mylapore, Chennai. Paste the [business profile](Business_Profile.md) and the relevant preceding output with each prompt. Treat suggestions as hypotheses. Never invent prices, customer quotes, availability, keyword volumes or rankings.
 
-Create SEO-optimized website content for a fictional café business named "The Golden Sip", located in Chennai, Tamil Nadu.
+## 02 · Map search intent
 
-The business focuses on coffee, fresh fruit juices, milkshakes, and refreshing beverages.
+> As a local search editor, use the supplied brief to propose 24 search phrases across six pages. Assign each page one primary phrase, two related phrases and a longer request. For each phrase explain what the reader wants, classify intent and identify one destination. Explain how you prioritised topics without measured search volumes.
 
-Generate helpful, original, readable, and business-focused content.
+Planning one page per need reduces overlap. [Keyword map](Keyword_Research.md)
 
-Follow these requirements:
+## 03 · Plan the cluster
 
-1. Identify relevant primary and secondary keywords.
-2. Classify keywords based on search intent.
-3. Generate SEO blog outlines using H1, H2, and H3 headings.
-4. Write a complete SEO-friendly blog article.
-5. Generate related supporting blog topics.
-6. Suggest relevant internal linking opportunities.
-7. Create local SEO content targeting Chennai.
-8. Generate suitable SEO titles and meta descriptions.
+> Group the keyword map into local discovery, coffee education, food and meetups. Choose one pillar guide and five supporting articles. Give each a distinct title, slug, main query and meta description. Suggest specific links in both directions and explain where subjects overlap.
 
-Avoid keyword stuffing, misleading claims, fake reviews, and unsupported business information.
+This defines the scope before drafting. [Content plan](Content_Cluster.md)
 
-## 3. Keyword Research Prompt
+## 04 · Outline the articles
 
-Generate primary, secondary, and long-tail keywords for The Golden Sip. Classify each keyword according to its search intent and explain how it can support the website's SEO strategy.
+> For each page write one H1, question-led H2 sections and H3 subsections where they help readers choose. Place time-sensitive details behind a verification note. Add a practical next step to each outline. Avoid generic introductions.
 
-## 4. Blog Generation Prompt
+This makes the reader’s decision visible in the structure. [Outlines](SEO_Blog_Outline.md)
 
-Write an informative SEO blog article about the café experience and beverage varieties offered by The Golden Sip. Use a clear H1-H3 structure, natural keyword placement, short paragraphs, and a suitable conclusion.
+## 05 · Draft the main guide
 
-## 5. Content Cluster Prompt
+> Write a long-form local guide for someone meeting a friend. Start with the verified address and directions. Explain drinks, food and seating in natural Indian English. Link to all five supporting articles using descriptive anchor text. Cite business claims, distinguish past coverage from present availability and end with a useful action.
 
-Generate one main pillar topic and six related supporting blog topics for The Golden Sip. Include a target keyword for each topic and explain their relationship.
+The guide answers local and navigational queries first. [Pillar article](SEO_Blog_Article.md)
 
-## 6. Internal Linking Prompt
+## 06 · Write supporting articles
 
-Create an internal linking plan connecting the pillar article and supporting blog articles. Suggest relevant anchor text for each link.
+> Write one standalone article for each supporting outline. Start with a real choice, explain the options, give a practical example and link back to the main guide and a related article. Keep tasting suggestions subjective. Avoid claiming that a specific dish is available today.
 
-## 7. Local SEO Prompt
+Each article must answer its own question. [Five articles](Supporting_Blogs/)
 
-Generate local SEO content for The Golden Sip targeting Chennai. Include local keywords, an SEO title, a meta description, and practical local SEO recommendations.
+## 07 · Review and refine
 
-## 8. Expected AI Output
+> Compare the copy against the business sources and the keyword map. Flag unsupported claims, duplicated intent, stale details and missing links. Provide a table of changes with reasons. Separate proposed evaluation metrics from measured outcomes. Return revised Markdown with working relative links.
 
-The prompt workflow produces:
-- Keyword research
-- SEO blog outlines
-- Long-form blog content
-- Content clusters
-- Internal linking strategies
-- Local SEO content
-
-## 9. Conclusion
-
-This prompt engineering workflow demonstrates how AI can support SEO content planning and creation for a local business website.
+This keeps revisions traceable. [Editing record](Content_Refinement.md) · [Links](Internal_Linking_Strategy.md)

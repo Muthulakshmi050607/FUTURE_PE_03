@@ -1,53 +1,31 @@
-# FUTURE_PE_03 – AI SEO Blog & Content Cluster Generator
+# BrewRank AI · A café guide for Mylapore
 
-## Project Name: The Golden Sip
+**Muthu Lakshmi | Future Interns | Prompt Engineering | Task 03**
 
-### 1. Project Overview
-The Golden Sip is a fictional café and beverage business based in Chennai, Tamil Nadu.
+A friend asks where to meet for coffee. What should come first in a search result — a long description of the beans or a map? This independent project starts with directions to The Brew Room and links to five guides on ordering, food and meeting friends.
 
-This project demonstrates how Artificial Intelligence and Prompt Engineering can be used to generate SEO-optimized blog content and content clusters for a business website.
+[Read the main guide](SEO_Blog_Article.md) · [Project report](BrewRank_AI_Report.pdf) · [Editable report](BrewRank_AI_Report.docx)
 
-### 2. Project Objective
-The objective is to develop an AI-powered prompt workflow that helps businesses create search-engine-friendly content, improve content organization, and target relevant local keywords.
+## Open the website
 
-### 3. Tools Used
-- ChatGPT – AI content generation
-- GitHub – Project documentation
-- Markdown – Content documentation
+Extract the full ZIP. Open **Website/index.html** in a browser. Search by subject or filter by category. Use the reading list to save articles in your browser when local storage is available. All articles work offline. Maps and references require internet. For GitHub Pages the root [index.html](index.html) points to the website.
 
-### 4. Project Features
-- SEO keyword research
-- Search intent classification
-- SEO blog outline generation (H1–H3)
-- Long-form SEO blog generation
-- Content cluster generation
-- Internal linking suggestions
-- Local SEO content generation
-- AI prompt engineering workflow
+## Explore the work
 
-### 5. Project Files
-
-| File Name | Description |
+| Stage | Files |
 |---|---|
-| Business_Profile.md | Business overview |
-| Keyword_Research.md | SEO keyword research |
-| SEO_Blog_Outline.md | Blog structure |
-| SEO_Blog_Article.md | Complete SEO blog |
-| Content_Cluster.md | Related blog topics |
-| Internal_Linking_Strategy.md | Internal linking plan |
-| Local_SEO_Content.md | Chennai-focused SEO |
-| Prompt_Engineering.md | AI prompt workflow |
+| Research | [Business profile](Business_Profile.md) · [Local copy](Local_SEO_Content.md) |
+| Prompt design | [Reusable prompts](Prompt_Engineering.md) · [Original screenshots](Screenshots/01_Business_Profile/) |
+| Search strategy | [24 proposed keywords](Keyword_Research.md) · [Metadata](Content_Cluster.md) |
+| Structure | [H1–H3 outlines](SEO_Blog_Outline.md) · [Internal links](Internal_Linking_Strategy.md) |
+| Review | [Refinement decisions](Content_Refinement.md) · [Supporting articles](Supporting_Blogs/) |
 
-### 6. Expected Benefits
-- Better content organization
-- Improved keyword targeting
-- Helpful and readable blog content
-- Stronger internal linking structure
-- Better local SEO planning
+![Six-page cluster](Diagrams/Content_Cluster.svg)
 
-### 7. Conclusion
-This project demonstrates the practical use of AI and Prompt Engineering for SEO content creation and digital marketing strategy.
+## Scope and evidence
 
-**Internship:** Future Interns – Prompt Engineering Internship  
-**Task:** Task 03 – AI SEO Blog & Content Cluster Generator  
-**Business:** The Golden Sip
+The 18 screenshots preserve the first prompt and response, including early topic ideas. The complete prompt is transcribed in [Prompt 01](Prompts/01_Business_Profile.md). The edited pack selects six articles from that larger plan. The business profile records the original planning direction. Final page titles and descriptions are in the content plan.
+
+Tools used include ChatGPT for drafting, Markdown for documentation and HTML, CSS and JavaScript for the offline demo. The prompts can be reused with a different brief. The site displays prepared articles and does not call an AI service.
+
+[Future Interns assignment](https://futureinterns.com/prompt-engineering-task-3-2026/) · Independent educational project. No affiliation with the café, publication on its behalf or measured SEO performance is claimed.

@@ -1,42 +1,15 @@
-# Local SEO Content – The Golden Sip
+# Local SEO · Mylapore
 
-## 1. Business Name
-The Golden Sip
+## A visit to The Brew Room on RK Salai
 
-## 2. Target Location
-Chennai, Tamil Nadu, India.
+Meeting a friend for coffee in Mylapore? Look for The Brew Room at The Savera Hotel, 146, Dr Radha Krishnan Salai, Chennai 600004. The garden setting is one reason to plan a visit. If an outdoor table is important to you, check availability before travelling.
 
-## 3. Primary Local SEO Keyword
-Best cafe in Chennai
+[Get directions](https://www.google.com/maps/search/?api=1&query=The+Brew+Room+Mylapore+Chennai&query_place_id=ChIJLflVwzBmUjoRSE5EMuBRsZM) · [Read the café guide](SEO_Blog_Article.md) · [Plan a meetup](Supporting_Blogs/05_garden_cafe_meetup.md)
 
-## 4. Supporting Local Keywords
-- Coffee shop in Chennai
-- Cafe for friends in Chennai
-- Fresh juice shop in Chennai
-- Beverage cafe in Chennai
-- Affordable cafe in Chennai
+## Editorial checklist
 
-## 5. Local SEO Introduction
-
-Looking for a café experience in Chennai? The Golden Sip is a fictional café concept focused on coffee, refreshing beverages, fresh fruit juices, and milkshakes.
-
-Designed around a welcoming atmosphere, The Golden Sip aims to offer an enjoyable place for friends and families to spend time together.
-
-## 6. Local SEO Meta Title
-The Golden Sip | Café and Beverages in Chennai
-
-## 7. Local SEO Meta Description
-Explore The Golden Sip, a fictional Chennai café concept featuring coffee, refreshing beverages, fruit juices, and milkshakes.
-
-## 8. Local SEO Recommendations
-
-- Include Chennai naturally in website content.
-- Create location-focused blog articles.
-- Add accurate business contact details when available.
-- Use consistent business information across online platforms.
-- Create a Google Business Profile only if the business becomes eligible and genuinely operates.
-- Avoid fake addresses, reviews, and business details.
-
-## 9. Conclusion
-
-Local SEO helps businesses reach people searching for relevant services in their area. The Golden Sip can use Chennai-focused keywords and helpful content to improve its local search visibility.
+- Use the same address format across the location page, guide and listings. Check the [directory entry](https://findinchennai.com/the-brew-room) against business confirmation before publication.
+- Verify phone, hours, booking policy, menu and accessibility with the venue. Leave unknown details out.
+- Use the area and city where they clarify location. Avoid repeating near-identical neighbourhood pages.
+- Describe actual photos accurately. The demo uses original illustrations and carries no claim that they show the venue.
+- Confirm owner approval and the production URL before adding business schema or publishing. The demo requests no indexing.

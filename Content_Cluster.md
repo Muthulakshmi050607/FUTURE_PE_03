@@ -1,39 +1,47 @@
-# Content Cluster – The Golden Sip
+# Content cluster and page metadata
 
-## Main Topic (Pillar Content)
-Best Café in Chennai – Discover The Golden Sip
+![Six-page content map](Diagrams/Content_Cluster.svg)
 
-## Supporting Blog Topics
+One location guide connects five articles. Coffee, food, local discovery and café meetups form the four themes. Each query family has one main destination.
 
-### Blog 1: Different Types of Coffee Every Coffee Lover Should Know
-Target Keyword: Types of coffee
+## [A coffee lover’s guide to The Brew Room in Mylapore](SEO_Blog_Article.md)
 
-### Blog 2: Best Refreshing Summer Drinks to Try
-Target Keyword: Refreshing summer drinks
+- Primary query — café in Mylapore
+- Proposed slug — `/brew-room-mylapore/`
+- SEO title — A coffee lover’s guide to The Brew Room in Mylapore
+- Meta description — Find The Brew Room at The Savera Hotel in Chennai, compare coffee styles and plan a breakfast or garden catch-up in Mylapore.
 
-### Blog 3: Popular Milkshake Flavours to Explore
-Target Keyword: Milkshake flavours
+## [Cappuccino or latte? Start with the foam](Supporting_Blogs/01_cappuccino_vs_latte.md)
 
-### Blog 4: Benefits of Including Fresh Fruit Juices in Your Diet
-Target Keyword: Fresh fruit juices
+- Primary query — cappuccino vs latte
+- Proposed slug — `/cappuccino-vs-latte/`
+- SEO title — Cappuccino or latte? Start with the foam
+- Meta description — Compare the texture of a latte and a cappuccino, then use a simple question to choose your next espresso drink.
 
-### Blog 5: How to Choose a Comfortable Café for Spending Time with Friends
-Target Keyword: Comfortable cafe in Chennai
+## [Cold brew, iced coffee or hot coffee?](Supporting_Blogs/02_cold_brew_vs_iced_coffee.md)
 
-### Blog 6: Hot Coffee vs Iced Coffee – What's the Difference?
-Target Keyword: Hot coffee vs iced coffee
+- Primary query — cold brew vs iced coffee
+- Proposed slug — `/cold-brew-vs-iced-coffee/`
+- SEO title — Cold brew, iced coffee or hot coffee?
+- Meta description — Learn how brewing temperature differs from serving temperature and what to ask before choosing a cold coffee.
 
-## Content Cluster Strategy
+## [Breakfast and coffee in Mylapore](Supporting_Blogs/03_breakfast_in_mylapore.md)
 
-- The pillar blog introduces The Golden Sip and its café concept.
-- Each supporting blog explores a related beverage or café topic.
-- Supporting blogs link back to the pillar article.
-- Relevant supporting blogs can also link to one another.
+- Primary query — breakfast café in Mylapore
+- Proposed slug — `/breakfast-in-mylapore/`
+- SEO title — Breakfast and coffee in Mylapore
+- Meta description — Plan breakfast near RK Salai with a simple checklist for timing, food, coffee and meeting a friend at The Brew Room.
 
-## SEO Benefits
+## [Coffee and dessert pairings to try](Supporting_Blogs/04_coffee_dessert_pairings.md)
 
-1. Organizes website content.
-2. Helps search engines understand related topics.
-3. Creates useful internal linking opportunities.
-4. Improves content navigation.
-5. Supports topical relevance.
+- Primary query — coffee and dessert pairings
+- Proposed slug — `/coffee-dessert-pairings/`
+- SEO title — Coffee and dessert pairings to try
+- Meta description — Try three ways to pair coffee with cake or a pastry, then use a small tasting exercise to find your favourite combination.
+
+## [Planning a garden café meetup in Chennai](Supporting_Blogs/05_garden_cafe_meetup.md)
+
+- Primary query — garden café in Chennai
+- Proposed slug — `/garden-cafe-meetup/`
+- SEO title — Planning a garden café meetup in Chennai
+- Meta description — Pick a clear meeting point in Mylapore, check outdoor seating and agree on a backup before your group sets out.
