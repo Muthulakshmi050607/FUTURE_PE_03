@@ -1,6 +1,6 @@
 # BrewRank AI · A Café Guide for Mylapore
 
-**Muthu Lakshmi | Future Interns | Prompt Engineering | Task 03**
+**R.Muthu Lakshmi | Future Interns | Prompt Engineering | Task 03**
 
 ### AI-Powered SEO Blog & Content Cluster Generator for Business Websites
 
