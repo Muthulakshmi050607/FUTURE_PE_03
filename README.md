@@ -1,164 +1,207 @@
-# BrewRank AI · A Café Guide for Mylapore
+# ☕ BrewRank AI – SEO Blog & Content Cluster Generator
 
 **Muthu Lakshmi | Future Interns | Prompt Engineering | Task 03**
 
-### AI-Powered SEO Blog & Content Cluster Generator for Business Websites
+An AI-assisted SEO content marketing project developed around a real local business, The Brew Room, Mylapore, Chennai.
 
-A friend asks where to meet for coffee. What should come first in a search result — a long description of the beans or a map? This independent project starts with directions to The Brew Room and links to five guides on ordering, food and meeting friends.
+## 🌐 Live Website
 
-## 🌐 Live Project Demo
+[Explore BrewRank AI](https://muthulakshmi050607.github.io/FUTURE_PE_03/Website/)
 
-Explore BrewRank AI, an interactive SEO content website developed as an educational case study for The Brew Room, Mylapore, Chennai.
+[Project Report](BrewRank_AI_Report.pdf) · [Editable Report](BrewRank_AI_Report.docx) · [Main Blog Article](SEO_Blog_Article.md)
 
-- 🌐 [Visit Live Website](https://muthulakshmi050607.github.io/FUTURE_PE_03/)
-- 📄 [View Project Report](BrewRank_AI_Report.pdf)
-- 📝 [Download Editable Report](BrewRank_AI_Report.docx)
-- ☕ [Read the Main Guide](SEO_Blog_Article.md)
-- 📚 [Explore Supporting Blogs](Supporting_Blogs/)
-- 📊 [View SEO Content Cluster](Diagrams/Content_Cluster.svg)
-- 📸 [View Project Screenshots](Screenshots/01_Business_Profile/)
+## 📌 Project Overview
 
-## Business Information
+When someone searches for a café in Mylapore, they are often looking for more than just coffee. They want to know where it is, what to order and whether it is a suitable place to meet friends.
+
+BrewRank AI explores how prompt engineering and search engine optimisation can help local businesses create useful, relevant and interconnected content around these everyday searches.
+
+The project combines AI-assisted content generation, keyword research, content clustering and an interactive website.
+
+## 🏪 Business Profile
 
 | Details | Information |
 |---|---|
 | Business Name | The Brew Room |
 | Business Type | Café and Coffee Shop |
-| Location | Mylapore, Chennai, Tamil Nadu |
-| Project Name | BrewRank AI |
-| Domain | Prompt Engineering |
-| Internship | Future Interns |
-| Task | 03 |
+| Location | The Savera Hotel, Mylapore, Chennai |
+| Industry | Food and Beverage |
+| Project Focus | Local SEO and Content Marketing |
+| Target Audience | Students, professionals, coffee enthusiasts and visitors |
 
-📍 [View Business Location on Google Maps](https://www.google.com/maps/search/?api=1&query=The+Brew+Room+Mylapore+Chennai&query_place_id=ChIJLflVwzBmUjoRSE5EMuBRsZM)
+### Business References
 
-🔗 [Business Reference](https://findinchennai.com/the-brew-room)
+- [The Brew Room – Business Listing](https://findinchennai.com/the-brew-room)
+- [Google Maps Location](https://www.google.com/maps/search/?api=1&query=The+Brew+Room+Savera+Hotel+Mylapore+Chennai)
+- [Tripadvisor – Café Photos and Reviews](https://www.tripadvisor.in/Restaurant_Review-g304556-d7611088-Reviews-The_Brew_Room-Chennai_Madras_Chennai_District_Tamil_Nadu.html)
 
-## Project Deliverables
+## 🎯 Project Objectives
+
+- Develop a reusable SEO content generation workflow.
+- Identify relevant local and informational keywords.
+- Understand customer search intent.
+- Create a pillar article and supporting blog articles.
+- Develop an effective internal linking strategy.
+- Improve AI-generated content through prompt refinement.
+- Demonstrate the content through an interactive website.
+
+## 🚀 Website Features
+
+- Interactive café-themed homepage
+- Six interconnected café guides
+- Keyword-based article search
+- Category-based filtering
+- Bookmark and saved article functionality
+- Google Maps integration
+- Responsive website design
+- Interactive SEO Studio
+- Downloadable content plans
+- Reusable AI prompts
+
+## ✨ SEO Studio
+
+SEO Studio demonstrates how structured inputs can be transformed into an SEO content plan.
+
+Users can:
+
+1. Enter a target keyword.
+2. Select a target audience.
+3. Generate a structured content plan.
+4. Review suggested headings and metadata.
+5. Explore internal linking recommendations.
+6. Download the generated plan.
+7. Copy a reusable AI prompt.
+
+The current implementation uses an offline, template-based generation system. AI-assisted drafting was performed separately using ChatGPT. No live AI API or real-time keyword research service is connected.
+
+## 📊 Project Deliverables
 
 | Deliverable | Quantity |
 |---|---:|
 | Business Profile | 1 |
-| Keyword Candidates | 24 |
-| Structured Prompts | 7 |
-| Main Pillar Blog | 1 |
-| Supporting Blogs | 5 |
-| Total Blog Articles | 6 |
+| Proposed SEO Keywords | 24 |
+| Pillar Blog Article | 1 |
+| Supporting Blog Articles | 5 |
+| Total Café Guides | 6 |
 | Content Cluster Diagram | 1 |
-| Project Screenshots | 18 |
 | Interactive Website | 1 |
+| SEO Studio | 1 |
+| Business Profile Screenshots | 18 |
+| Project Reports | 2 |
 
-## Key Features
+## 📝 SEO Content Strategy
 
-- AI-assisted SEO content generation
-- Keyword research and search intent classification
-- SEO-friendly H1–H3 blog structures
-- Long-form pillar blog development
-- Content cluster generation
-- Internal linking strategy
-- Local SEO optimisation
-- Meta titles and descriptions
-- Content evaluation and refinement
-- Interactive blog search and category filtering
-- Save and revisit articles
+The project follows a pillar-page and content-cluster approach.
 
-## Open the Website
+### Pillar Article
 
-### Online Access
+[A Coffee Lover's Guide to The Brew Room in Mylapore](SEO_Blog_Article.md)
 
-Visit the live project through GitHub Pages.
+### Supporting Blog Topics
 
-🌐 [Launch BrewRank AI](https://muthulakshmi050607.github.io/FUTURE_PE_03/)
+- Cappuccino vs Latte
+- Cold Brew vs Iced Coffee
+- Breakfast in Mylapore
+- Coffee and Dessert Pairings
+- Planning a Garden Café Meetup
 
-### Offline Access
+[Explore Supporting Blogs](Supporting_Blogs/)
 
-1. Download and extract the complete repository ZIP.
+## 🔗 Content Cluster Architecture
+
+![BrewRank AI Content Cluster](Diagrams/Content_Cluster.svg)
+
+Each supporting article connects to the main pillar article and relevant related topics to create a connected reading experience.
+
+## 🧠 Prompt Engineering Workflow
+
+1. Business research and profile generation
+2. Target audience identification
+3. Keyword research and search intent analysis
+4. Content cluster generation
+5. SEO blog outline creation
+6. AI-assisted article generation
+7. Metadata optimisation
+8. Internal linking strategy
+9. Content evaluation and refinement
+10. Website implementation
+
+## 📂 Project Documentation
+
+| File | Description |
+|---|---|
+| [Business Profile](Business_Profile.md) | Business details and target audience |
+| [Keyword Research](Keyword_Research.md) | Proposed keywords and search intent |
+| [Prompt Engineering](Prompt_Engineering.md) | Structured prompt development |
+| [Content Cluster](Content_Cluster.md) | Topic organisation and metadata |
+| [SEO Blog Outline](SEO_Blog_Outline.md) | H1, H2 and H3 heading structure |
+| [SEO Blog Article](SEO_Blog_Article.md) | Main pillar article |
+| [Supporting Blogs](Supporting_Blogs/) | Five supporting articles |
+| [Internal Linking Strategy](Internal_Linking_Strategy.md) | Connections between articles |
+| [Local SEO Content](Local_SEO_Content.md) | Location-focused content |
+| [Content Refinement](Content_Refinement.md) | Content evaluation and improvements |
+| [Prompts](Prompts/) | Prompt documentation |
+| [Screenshots](Screenshots/01_Business_Profile/) | Original business profile generation |
+| [Diagrams](Diagrams/) | Content architecture |
+| [Website](Website/) | Interactive website implementation |
+
+## 🛠️ Tools and Technologies
+
+| Technology | Purpose |
+|---|---|
+| ChatGPT | AI-assisted content generation |
+| Prompt Engineering | Structured content development |
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Interactive functionality |
+| Local Storage | Saved article management |
+| Markdown | Project documentation |
+| GitHub | Version control |
+| GitHub Pages | Website deployment |
+
+## 💻 How to Run Locally
+
+1. Download or clone this repository.
 2. Open the Website folder.
 3. Open index.html in a browser.
-4. Search for articles or filter them by category.
-5. Save preferred articles using the reading list feature.
+4. Explore the café guides and SEO Studio.
 
-All articles work offline. Maps and external references require an internet connection. Saved articles depend on browser local storage availability.
+The prepared articles and template-based SEO Studio work offline. External references and Google Maps require an internet connection.
 
-## Explore the Work
+## 📚 Key Learning Outcomes
 
-| Stage | Files |
-|---|---|
-| Research | [Business Profile](Business_Profile.md) · [Local SEO Content](Local_SEO_Content.md) |
-| Prompt Design | [Reusable Prompts](Prompt_Engineering.md) · [Original Screenshots](Screenshots/01_Business_Profile/) |
-| Search Strategy | [24 Proposed Keywords](Keyword_Research.md) · [Metadata](Content_Cluster.md) |
-| SEO Structure | [H1–H3 Outlines](SEO_Blog_Outline.md) · [Internal Links](Internal_Linking_Strategy.md) |
-| Content Generation | [Pillar Blog](SEO_Blog_Article.md) · [Supporting Articles](Supporting_Blogs/) |
-| Review | [Content Refinement](Content_Refinement.md) |
-| Documentation | [PDF Report](BrewRank_AI_Report.pdf) · [Word Report](BrewRank_AI_Report.docx) |
+Through this project, I learned how to:
 
-## SEO Content Cluster
+- Design effective and reusable AI prompts.
+- Understand different types of search intent.
+- Organise content using topic clusters.
+- Create SEO-friendly blog structures.
+- Develop internal linking strategies.
+- Refine AI-generated content for readability.
+- Connect content marketing with web development.
 
-The project follows a pillar-and-cluster content strategy that connects one main article with five supporting articles across four content themes.
+## 📄 Project Reports
 
-![SEO Content Cluster](Diagrams/Content_Cluster.svg)
+- [View PDF Report](BrewRank_AI_Report.pdf)
+- [Download Editable Report](BrewRank_AI_Report.docx)
 
-## Prompt Engineering Workflow
+## 👩‍💻 Author
 
-1. Business research and profile development
-2. Keyword research and search intent mapping
-3. Content cluster planning
-4. SEO blog outline generation
-5. Pillar blog creation
-6. Supporting blog generation
-7. Content evaluation and refinement
+**Muthu Lakshmi**
 
-## Tools and Technologies
+B.Tech Computer Science Student  
+Prompt Engineering Intern – Future Interns
 
-| Tool | Purpose |
-|---|---|
-| ChatGPT | AI-assisted content generation and prompt engineering |
-| HTML5 | Website structure |
-| CSS3 | Website styling and responsive layout |
-| JavaScript | Search, filters and reading list functionality |
-| Markdown | Project documentation |
-| GitHub | Repository management |
-| GitHub Pages | Website hosting |
+[GitHub](https://github.com/Muthulakshmi050607) | [LinkedIn](https://www.linkedin.com/in/muthu-lakshmi-483299322/)
 
-## Scope and Evidence
+## 📌 Internship Reference
 
-The 18 screenshots preserve the first prompt and response, including early topic ideas. The complete prompt is transcribed in [Prompt 01](Prompts/01_Business_Profile.md).
-
-The edited content pack selects six articles from the larger preliminary plan. The business profile records the original planning direction. Final page titles and descriptions are documented in the content plan.
-
-The prompts can be reused with a different business brief. The website displays prepared articles and does not call a live AI service.
-
-Keyword candidates and SEO objectives are proposed recommendations. Search volumes, ranking improvements, website traffic and conversion results have not been measured.
-
-## Learning Outcomes
-
-- Understanding local SEO and search intent
-- Designing reusable AI prompts
-- Creating structured and reader-friendly blog content
-- Developing pillar pages and supporting content clusters
-- Applying internal linking and on-page SEO techniques
-- Evaluating AI-generated content for accuracy and relevance
-
-## Business References
-
-- [Find in Chennai – The Brew Room](https://findinchennai.com/the-brew-room)
-- [Mylapore Times – The Brew Room's 10th Anniversary](https://www.mylaporetimes.com/2024/05/the-brew-room-at-hotel-savera-celebrates-10-years-what-has-been-your-fav-choice-here/)
-- [LBB Chennai – The Brew Room](https://lbb.in/chennai/brew-room-savera-hotel/)
-
-## Internship Details
-
-**Author:** Muthu Lakshmi
-
-**Organisation:** Future Interns
-
-**Domain:** Prompt Engineering
-
-**Task:** 03 – AI SEO Blog & Content Cluster Generator for Business Websites
-
-**Official Task Reference:** [Future Interns Task 03](https://futureinterns.com/prompt-engineering-task-3-2026/)
+[Future Interns – Prompt Engineering Task 03](https://futureinterns.com/prompt-engineering-task-3-2026/)
 
 ## Disclaimer
 
-This is an independent educational project developed as part of the Future Interns Prompt Engineering Internship. It is not affiliated with, endorsed by or sponsored by The Brew Room or The Savera Hotel.
+This is an independent educational project developed for internship and learning purposes.
 
-All SEO strategies and content recommendations are created for educational purposes.
+The Brew Room is used as a real-world business case study. This project is not affiliated with, sponsored by or officially endorsed by The Brew Room or The Savera Hotel.
+
+Keyword priorities and SEO strategies are proposed recommendations. No actual search rankings, traffic improvements or business performance results are claimed.
